@@ -1,0 +1,223 @@
+@import url(/css/componenest/root.css);
+
+.keep_in_touch {
+    width: 100%;
+    background-color: var(--body);
+
+}
+
+.keep_in_touch_1 {
+    width: 100%;
+    padding-left: 150px;
+    padding-right: 150px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.keep_in_touch_2 {
+    font-size: 44px;
+    font-weight: 500;
+    line-height: 120%;
+    text-align: center;
+    font-family: "Jost", sans-serif;
+    color: var(--headercolor);
+    margin-bottom: 25px;
+}
+
+.keep_in_touch_4,
+.keep_in_touch_5,
+.keep_in_touch_6 {
+    font-family: "Jost", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    cursor: pointer;
+    color: var(--headercolor);
+}
+.keep_in_touch_main{
+    width: 100%;
+    background-color:var(--body);
+
+}
+
+.keep_in_touch_input {
+    margin-top: 100px;
+    width:1177px;
+    height: 700px;
+    margin-left: 150px;
+    margin-right: 150px;
+    background-color: var(--white);
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+  
+}
+
+.keep_in_touch_input_1 {
+    background-color: var(--white);
+}
+
+.keep_in_touch_input_title {
+    margin-bottom: 25px;
+    padding-top: 50px;
+    margin-left: 50px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 133%;
+    font-family: "Jost", sans-serif;
+}
+
+.keep_in_touch_input_2 {
+   width: 683px;
+    margin-bottom: 25px;
+    padding-top: 20px;
+    outline: none;
+    background-color: transparent;
+    padding: 16px 20px;
+    color: #95999D;
+    font-size: 14px;
+    font-weight: 400;
+    border: 1px solid #E0E2E3;
+    margin-left: 50px;
+}
+
+.keep_in_touch_input_2_1,.keep_in_touch_input_3_1 {
+    border: none;
+    outline: none;
+
+}
+.keep_in_touch_input_2_1_1{
+    float: inline-end;
+}
+.keep_in_touch_input_3{
+    width: 683px;
+    height: 208px;
+    margin-left: 50px;
+    outline: none;
+    background-color: transparent;
+    padding: 16px 20px;
+    transition: all 0.4s 
+ease-in-out;
+    color: #95999D;
+    font-size: 14px;
+    font-weight: 400;
+    border: 1px solid #E0E2E3;
+}
+.keep_in_touch_input_4_1{
+    border-radius: 4px;
+    border: 1px solid #C3C7C9;
+    margin-top: 6px;
+    background-color: var(--themecolor);
+    border-color: var(--themecolor);
+    float: left;
+        width: 1em;
+    height: 1em;
+    align-items: center;
+    text-align: center;
+    margin-left: 50px;
+}
+.keep_in_touch_input_4_2{
+    color: var(--text);
+    font-family: "Jost", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-left: 10px;
+}
+.keep_in_touch_input_5_1{
+    background-color: var(--headercolor);
+    color: var(--white);
+    cursor: pointer;
+    position: relative;
+    margin:25px 50px;
+    overflow: hidden;
+    vertical-align: middle;
+    display: inline-block;
+    border: none;
+    text-transform: capitalize;
+    text-align: center;
+     font-size: 16px;
+    font-weight: 400;
+    line-height: 1;
+    padding: 12px 16px;
+    border-radius: 0px;
+    z-index: 2;
+    transition: all .4s ease-in-out all;
+}
+.keep_in_touch_input_5_1::before{
+    content: " ";
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    z-index: -1;
+    background-color: var(--themecolor);
+    transition: all .4s ease-in-out all;
+}
+.keep_in_touch_input_5_1:hover::before{
+    width: 100%;
+    transition: .4s ease-in-out all;
+}
+.keep_in_touch_input_right{
+    margin-top: 100px;
+}
+.keep_in_touch_input_right_1{
+    margin-top: 20px;
+}
+
+.keep_in_touch_input_right_1_1{
+    font-family: "Jost", sans-serif;
+    font-weight: 100 !important;        
+    font-variant: normal;   
+    font-size: 40px;
+    color: var(--headercolor);
+}
+.keep_in_touch_input_right_1_2{
+    text-decoration: none;
+    outline: none ;
+    cursor: pointer;
+    color: var(--headercolor);
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Jost", sans-serif;
+}
+.keep_in_touch_share_1{
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    font-size: 16px;
+    display: block;
+    color: var(--headercolor);
+    transition: all 0.4s ease-in-out;
+    text-align: center;
+    background-color: var(--white);
+    border: 1px solid #E0E2E3;
+    text-decoration: none;
+    outline: none !important;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.keep_in_touch_share{
+    display: flex;
+    justify-content:flex-start;
+    gap: 10px;
+}
+.keep_in_touch_share_1:hover{
+    background-color: var(--themecolor);
+}
+.keep_in_touch_iframe{
+    margin-left: 150px;
+    margin-right: 150px;
+    background-color: var(--body);
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.keep_in_touch_iframe_1{
+    width: 1150px;
+    height: 450px;
+
+}
